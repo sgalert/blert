@@ -46,7 +46,7 @@ class TelegramAlarmListenerService : NotificationListenerService() {
         extras.getCharSequence(Notification.EXTRA_SUB_TEXT)?.let { fields.add(it.toString()) }
 
         if (Build.VERSION.SDK_INT >= 24) {
-            val messages = extras.getParcelableArray(Notification.EXTRA_MESSAGES)
+            val messages = extras.getParcelableArray("android.messages")
             messages?.forEach { msg ->
                 if (msg is android.os.Bundle) {
                     msg.getCharSequence("text")?.let { fields.add(it.toString()) }
