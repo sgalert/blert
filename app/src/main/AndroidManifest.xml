@@ -10,7 +10,7 @@
     <application
         android:allowBackup="true"
         android:label="Telegram Alarm"
-        android:theme="@android:style/Theme.Material.Light"
+        android:theme="@android:style/Theme.Material.Light">
 
         <activity
             android:name=".MainActivity"
